@@ -20,7 +20,7 @@
     "cssnano": "^7.0.4",
     "mini-css-extract-plugin": "^2.9.0",
     "file-loader": "^6.2.0",
-    "postcss": "^8.4.40",
+    "postcss": "^8.5.15",
     "postcss-preset-env": "^9.6.0",
     "postcss-import": "^16.1.0",
     "postcss-loader": "^8.1.1",
